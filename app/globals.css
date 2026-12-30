@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pool: #0f4c4a;
+  --color-pool-light: #17706b;
+  --color-wall: #fdfcf9;
+  --color-ink: #1c2b2a;
+  --color-soft: #566665;
+  --color-error: #b3261e;
+}
+
+@layer base {
+  body {
+    background: var(--color-pool);
+    color: var(--color-ink);
+    font-family: var(--font-geist-sans), sans-serif;
+  }
+
+  h1 {
+    @apply text-center text-3xl font-bold;
+  }
+
+  a {
+    @apply font-semibold text-pool-light underline underline-offset-4;
+  }
+}
